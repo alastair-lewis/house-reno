@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home Renovation — Kitchen &amp; Year-10 Floor Plans</title>
+<style>
+  :root {
+    --bg: #f8fafc;
+    --card: #ffffff;
+    --ink: #0f172a;
+    --muted: #64748b;
+    --line: #cbd5e1;
+    --border: #e2e8f0;
+    --blue: #2563eb;
+    --green: #15803d;
+    --amber: #d97706;
+    --red: #dc2626;
+    --teal: #0d9488;
+    --purple: #7c3aed;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 20px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.4;
+  }
+  header {
+    max-width: 1120px;
+    margin: 0 auto 18px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 12px;
+    border-bottom: 2px solid var(--ink);
+    padding-bottom: 10px;
+  }
+  header h1 { margin: 0; font-size: 20px; letter-spacing: -0.01em; }
+  header .meta { font-size: 13px; color: var(--muted); }
+  .tabs {
+    max-width: 1120px;
+    margin: 0 auto 16px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .tab {
+    border: 1px solid var(--line);
+    background: var(--card);
+    color: var(--ink);
+    padding: 7px 14px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .tab.active {
+    background: var(--ink);
+    color: #fff;
+    border-color: var(--ink);
+  }
+  section.sheet {
+    max-width: 1120px;
+    margin: 0 auto 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 18px 20px 20px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+  }
+  section.sheet.hidden { display: none; }
+  .sheet-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .sheet-head h2 { margin: 0; font-size: 16px; }
+  .sheet-head .sub { font-size: 12.5px; color: var(--muted); }
+  svg { width: 100%; height: auto; display: block; }
+  .orig-wrap { text-align: center; }
+  .orig-wrap img {
+    max-width: 100%;
+    max-height: 760px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+  }
+  .legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .legend-item { display: flex; align-items: center; gap: 6px; }
+  .swatch {
+    width: 16px;
+    height: 11px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+  .notes-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 12px;
+    margin-top: 14px;
+  }
+  .note-card {
+    background: #f8fafc;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+    font-size: 12.5px;
+  }
+  .note-card strong { display: block; margin-bottom: 3px; font-size: 13px; }
+  .badge {
+    display: inline-block;
+    padding: 1px 7px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-left: 6px;
+  }
+  .b-green { background: #dcfce7; color: #166534; }
+  .b-red { background: #fee2e2; color: #991b1b; }
+  .b-amber { background: #fef3c7; color: #92400e; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Home Renovation — Main Floor Architectural Plan Study</h1>
+  <div class="meta">Existing Main Floor: 792 sq ft · North ↑ (Backyard at Top)</div>
+</header>
+
+<div class="tabs">
+  <a class="tab" href="./" style="text-decoration:none;border-color:var(--blue);color:var(--blue);">← 3D Walkthrough</a>
+  <button class="tab active" onclick="showTab('all', this)">All Plans</button>
+  <button class="tab" onclick="showTab('phase1', this)">Phase 1: Path A vs. Path B</button>
+  <button class="tab" onclick="showTab('year10', this)">Year 10: Options 1, 2 &amp; 3</button>
+</div>
+
+<!-- ==================== SHEET 1: PHASE 1 ==================== -->
+<section class="sheet" data-group="phase1">
+  <div class="sheet-head">
+    <h2>Sheet 1 — Phase 1 Kitchen Expansion (148 sq ft Kitchen + Rear Room as Dining)</h2>
+    <div class="sub">Scaled 11 px = 1 ft · Existing 8'×8' Kitchen + 10'6"×8' Dining merged · Brand-new Fridge &amp; DW reused</div>
+  </div>
+
+  <svg viewBox="0 0 980 455" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+        <path d="M 22 0 L 0 0 0 22" fill="none" stroke="#f1f5f9" stroke-width="1"/>
+      </pattern>
+    </defs>
+
+    <!-- ============ LEFT: PATH A ============ -->
+    <g transform="translate(15, 0)">
+      <text x="195" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">PATH A · Low Sunk-Cost Galley Expansion</text>
+      <text x="195" y="39" text-anchor="middle" font-size="11.5" fill="#475569">~$32.5k–$43.8k Self-GC (or &lt;$35k incl. cloth rewire w/ lean scope) · No steel beams</text>
+
+      <!-- Rear Dining Room (10' x 9'9") -->
+      <rect x="205" y="60" width="110" height="107" fill="url(#grid)" stroke="#0f172a" stroke-width="2.6"/>
+      <line x1="224" y1="60" x2="296" y2="60" stroke="#2563eb" stroke-width="4.5"/>
+      <line x1="205" y1="86" x2="205" y2="138" stroke="#2563eb" stroke-width="3.5"/>
+      <line x1="315" y1="86" x2="315" y2="138" stroke="#2563eb" stroke-width="3.5"/>
+      <!-- Oval dining table + 6 chairs -->
+      <ellipse cx="260" cy="115" rx="28" ry="18" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+      <circle cx="242" cy="91" r="4.5" fill="#e2e8f0" stroke="#64748b"/>
+      <circle cx="260" cy="89" r="4.5" fill="#e2e8f0" stroke="#64748b"/>
+      <circle cx="278" cy="91" r="4.5" fill="#e2e8f0" stroke="#64748b"/>
+      <circle cx="242" cy="139" r="4.5" fill="#e2e8f0" stroke="#64748b"/>
+      <circle cx="260" cy="141" r="4.5" fill="#e2e8f0" stroke="#64748b"/>
+      <circle cx="278" cy="139" r="4.5" fill="#e2e8f0" stroke="#64748b"/>
+      <text x="260" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">DINING</text>
+      <text x="260" y="76" text-anchor="middle" font-size="9.5" fill="#64748b">10' × 9'9"</text>
+
+      <!-- Original Main House (24'6" x 22'6") -->
+      <rect x="45" y="167" width="270" height="248" fill="url(#grid)" stroke="#0f172a" stroke-width="2.6"/>
+      <!-- Opening to Dining -->
+      <line x1="240" y1="167" x2="290" y2="167" stroke="#ffffff" stroke-width="5"/>
+
+      <!-- Bedroom 3 -->
+      <rect x="45" y="167" width="115" height="110" fill="#ffffff" fill-opacity="0.7" stroke="#0f172a" stroke-width="1.8"/>
+      <text x="102" y="218" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">BEDROOM 3</text>
+      <text x="102" y="233" text-anchor="middle" font-size="10" fill="#64748b">10'6" × 10'</text>
+
+      <!-- Stairs -->
+      <rect x="160" y="167" width="67" height="110" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>
+      <g stroke="#cbd5e1" stroke-width="1">
+        <line x1="164" y1="181" x2="191" y2="181"/><line x1="164" y1="191" x2="191" y2="191"/>
+        <line x1="164" y1="201" x2="191" y2="201"/><line x1="164" y1="211" x2="191" y2="211"/>
+        <line x1="164" y1="221" x2="191" y2="221"/><line x1="164" y1="231" x2="191" y2="231"/>
+        <line x1="196" y1="181" x2="223" y2="181"/><line x1="196" y1="191" x2="223" y2="191"/>
+        <line x1="196" y1="201" x2="223" y2="201"/><line x1="196" y1="211" x2="223" y2="211"/>
+        <line x1="196" y1="221" x2="223" y2="221"/><line x1="196" y1="231" x2="223" y2="231"/>
+        <line x1="193" y1="167" x2="193" y2="245" stroke="#94a3b8"/>
+      </g>
+      <text x="193" y="261" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">STAIRS</text>
+
+      <!-- Living Room -->
+      <line x1="45" y1="277" x2="160" y2="277" stroke="#0f172a" stroke-width="1.8"/>
+      <line x1="227" y1="277" x2="227" y2="371" stroke="#0f172a" stroke-width="1.8"/>
+      <line x1="80" y1="415" x2="180" y2="415" stroke="#2563eb" stroke-width="4.5"/>
+      <text x="122" y="346" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">LIVING ROOM</text>
+      <text x="122" y="362" text-anchor="middle" font-size="10" fill="#64748b">16'6" × 12'</text>
+
+      <!-- Existing Hall Doorway Kept -->
+      <line x1="227" y1="246" x2="227" y2="274" stroke="#ffffff" stroke-width="4"/>
+
+      <!-- Kept E-W Bulkhead -->
+      <line x1="227" y1="277" x2="315" y2="277" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 3"/>
+      <text x="271" y="273" text-anchor="middle" font-size="9" font-weight="600" fill="#64748b">Keep bulkhead</text>
+
+      <!-- East Wall 18'6" Counter Run -->
+      <rect x="292" y="171" width="22" height="193" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.3"/>
+      <!-- 30" Induction Range -->
+      <rect x="291" y="193" width="23" height="30" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+      <circle cx="298" cy="201" r="3" fill="none" stroke="#dc2626" stroke-width="1"/>
+      <circle cx="307" cy="201" r="3" fill="none" stroke="#dc2626" stroke-width="1"/>
+      <circle cx="298" cy="215" r="3" fill="none" stroke="#dc2626" stroke-width="1"/>
+      <circle cx="307" cy="215" r="3" fill="none" stroke="#dc2626" stroke-width="1"/>
+      <!-- Direct East Vent Arrow -->
+      <line x1="317" y1="208" x2="346" y2="208" stroke="#dc2626" stroke-width="2"/>
+      <polygon points="346,204 355,208 346,212" fill="#dc2626"/>
+      <text x="359" y="205" font-size="10" font-weight="700" fill="#dc2626">30" Induction</text>
+      <text x="359" y="218" font-size="9.5" fill="#dc2626">Direct vent out</text>
+
+      <!-- Existing Sink & DW under Window -->
+      <line x1="315" y1="296" x2="315" y2="334" stroke="#2563eb" stroke-width="4.5"/>
+      <rect x="295" y="301" width="16" height="26" rx="2" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+      <text x="326" y="317" font-size="10" font-weight="600" fill="#0f172a">Sink (stays)</text>
+      <rect x="293" y="332" width="20" height="24" fill="#f1f5f9" stroke="#64748b" stroke-width="1" stroke-dasharray="2 2"/>
+      <text x="326" y="347" font-size="9.5" fill="#64748b">DW (stays)</text>
+
+      <!-- West Stairwell Wall: Fridge + Pantry -->
+      <rect x="228" y="171" width="26" height="32" fill="#dbeafe" stroke="#2563eb" stroke-width="1.4"/>
+      <text x="241" y="190" text-anchor="middle" font-size="8.5" font-weight="700" fill="#1e3a8a">FRG</text>
+      <rect x="228" y="205" width="22" height="40" fill="#eff6ff" stroke="#2563eb" stroke-width="1.3"/>
+      <text x="239" y="228" text-anchor="middle" font-size="8" font-weight="700" fill="#1e40af">PNT</text>
+
+      <!-- Pass-through Bar + 3 Stools -->
+      <rect x="215" y="285" width="26" height="58" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.5"/>
+      <circle cx="206" cy="298" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+      <circle cx="206" cy="314" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+      <circle cx="206" cy="330" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+      <text x="197" y="295" text-anchor="end" font-size="9.5" font-weight="700" fill="#0369a1">Pass-thru</text>
+      <text x="197" y="307" text-anchor="end" font-size="9.5" fill="#0369a1">bar (3 stools)</text>
+
+      <!-- Stack Pier -->
+      <rect x="222" y="347" width="10" height="24" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+      <text x="217" y="362" text-anchor="end" font-size="9" font-weight="600" fill="#b45309">Stack pier</text>
+
+      <!-- Front Entry -->
+      <line x1="227" y1="371" x2="245" y2="371" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="281" y1="371" x2="315" y2="371" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="257" y1="415" x2="287" y2="415" stroke="#0f172a" stroke-width="4.5"/>
+      <text x="271" y="398" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">ENTRY</text>
+
+      <!-- Dimension annotation -->
+      <text x="271" y="438" text-anchor="middle" font-size="10" fill="#475569">← 8'0" wide × 18'6" kitchen corridor →</text>
+    </g>
+
+    <!-- ============ RIGHT: PATH B ============ -->
+    <g transform="translate(475, 0)">
+      <text x="235" y="22" text-anchor="middle" font-size="15" font-weight="700" fill="#0f172a">PATH B · Stepping Stone + Year-10 Ghost</text>
+      <text x="235" y="39" text-anchor="middle" font-size="11.5" fill="#475569">~$75k–$95k Self-GC · Flush beams · Permanent west core stays in Yr 10</text>
+
+      <!-- Yr 10 Ghost Zones -->
+      <rect x="20" y="60" width="160" height="107" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 4"/>
+      <text x="100" y="109" text-anchor="middle" font-size="10.5" font-weight="700" fill="#64748b">Yr 10: Rear + 2nd Flr</text>
+      <text x="100" y="124" text-anchor="middle" font-size="9.5" fill="#64748b">(Family / Dining wing)</text>
+
+      <rect x="290" y="60" width="88" height="355" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="6 4"/>
+      <text x="334" y="330" text-anchor="middle" font-size="10" font-weight="700" fill="#64748b">Yr 10:</text>
+      <text x="334" y="344" text-anchor="middle" font-size="10" fill="#64748b">+7' East</text>
+      <text x="334" y="358" text-anchor="middle" font-size="9" fill="#64748b">(Driveway)</text>
+
+      <!-- Rear Dining Room -->
+      <rect x="180" y="60" width="110" height="107" fill="url(#grid)" stroke="#0f172a" stroke-width="2.6"/>
+      <line x1="200" y1="60" x2="270" y2="60" stroke="#2563eb" stroke-width="4.5"/>
+      <ellipse cx="235" cy="115" rx="28" ry="18" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
+      <text x="235" y="118" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">DINING</text>
+      <text x="235" y="76" text-anchor="middle" font-size="9.5" fill="#64748b">10' × 9'9"</text>
+
+      <!-- Original Main House -->
+      <rect x="20" y="167" width="270" height="248" fill="url(#grid)" stroke="#0f172a" stroke-width="2.6"/>
+      <!-- Demolished East Wall indicator for Yr 10 -->
+      <line x1="290" y1="171" x2="290" y2="368" stroke="#d97706" stroke-width="3.5" stroke-dasharray="5 3"/>
+      <line x1="215" y1="167" x2="265" y2="167" stroke="#ffffff" stroke-width="5"/>
+
+      <!-- Bed 3 & Stairs -->
+      <rect x="20" y="167" width="115" height="110" fill="#ffffff" fill-opacity="0.7" stroke="#0f172a" stroke-width="1.8"/>
+      <text x="77" y="218" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">BEDROOM 3</text>
+      <text x="77" y="233" text-anchor="middle" font-size="10" fill="#64748b">10'6" × 10'</text>
+
+      <rect x="135" y="167" width="67" height="110" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>
+      <g stroke="#cbd5e1" stroke-width="1">
+        <line x1="139" y1="181" x2="166" y2="181"/><line x1="139" y1="191" x2="166" y2="191"/>
+        <line x1="139" y1="201" x2="166" y2="201"/><line x1="139" y1="211" x2="166" y2="211"/>
+        <line x1="139" y1="221" x2="166" y2="221"/><line x1="171" y1="181" x2="198" y2="181"/>
+        <line x1="171" y1="191" x2="198" y2="191"/><line x1="171" y1="201" x2="198" y2="201"/>
+        <line x1="171" y1="211" x2="198" y2="211"/><line x1="171" y1="221" x2="198" y2="221"/>
+        <line x1="168" y1="167" x2="168" y2="245" stroke="#94a3b8"/>
+      </g>
+      <text x="168" y="261" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">STAIRS</text>
+
+      <!-- Open Living Room -->
+      <line x1="20" y1="277" x2="135" y2="277" stroke="#0f172a" stroke-width="1.8"/>
+      <line x1="55" y1="415" x2="155" y2="415" stroke="#2563eb" stroke-width="4.5"/>
+      <text x="95" y="346" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0f172a">OPEN LIVING</text>
+      <text x="95" y="362" text-anchor="middle" font-size="10" fill="#64748b">~14'6" clear × 12'</text>
+
+      <!-- PERMANENT WEST ANCHOR WALL (10'6" continuous) -->
+      <rect x="203" y="170" width="26" height="104" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <line x1="203" y1="201" x2="229" y2="201" stroke="#15803d" stroke-width="1"/>
+      <line x1="203" y1="236" x2="229" y2="236" stroke="#15803d" stroke-width="1"/>
+      <text x="216" y="189" text-anchor="middle" font-size="8.5" font-weight="700" fill="#14532d">PNT</text>
+      <text x="216" y="222" text-anchor="middle" font-size="8.5" font-weight="700" fill="#14532d">FRG</text>
+      <text x="216" y="258" text-anchor="middle" font-size="8.5" font-weight="700" fill="#14532d">IND</text>
+
+      <!-- Flush Structural Beams -->
+      <line x1="202" y1="277" x2="290" y2="277" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 3"/>
+      <line x1="202" y1="277" x2="202" y2="358" stroke="#2563eb" stroke-width="3" stroke-dasharray="6 3"/>
+
+      <!-- Phase 1 Seating Bar -->
+      <rect x="196" y="289" width="32" height="62" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <text x="212" y="323" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0369a1">BAR</text>
+      <circle cx="186" cy="303" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+      <circle cx="186" cy="321" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+      <circle cx="186" cy="339" r="5" fill="#ffffff" stroke="#0f172a" stroke-width="1.3"/>
+
+      <!-- Entry Privacy Screen -->
+      <rect x="198" y="357" width="38" height="14" fill="#cbd5e1" stroke="#334155" stroke-width="1.5"/>
+      <text x="217" y="384" text-anchor="middle" font-size="8.5" font-weight="600" fill="#475569">Entry screen</text>
+
+      <!-- Phase 1 Modular East Sink Wall (removed Yr 10) -->
+      <rect x="267" y="287" width="22" height="76" fill="#fef3c7" stroke="#d97706" stroke-width="1.6" stroke-dasharray="4 2"/>
+      <rect x="271" y="303" width="15" height="24" rx="2" fill="#ffffff" stroke="#92400e" stroke-width="1.2"/>
+      <text x="278" y="346" text-anchor="middle" font-size="8" font-weight="700" fill="#92400e">DW</text>
+
+      <!-- Yr 10 Future Island straddling old east wall -->
+      <rect x="271" y="178" width="38" height="92" fill="#f3e8ff" fill-opacity="0.7" stroke="#7c3aed" stroke-width="1.8" stroke-dasharray="5 3"/>
+      <text x="290" y="220" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6d28d9">Yr 10</text>
+      <text x="290" y="233" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6d28d9">ISLAND</text>
+
+      <!-- Callouts on right -->
+      <text x="392" y="192" font-size="10.5" font-weight="700" fill="#15803d">Permanent Core</text>
+      <text x="392" y="206" font-size="9.5" fill="#475569">10'6" stairwell wall</text>
+      <text x="392" y="219" font-size="9.5" fill="#475569">stays intact Yr 10</text>
+
+      <text x="392" y="264" font-size="10.5" font-weight="700" fill="#d97706">Modular Sink Wall</text>
+      <text x="392" y="278" font-size="9.5" fill="#475569">Removed when east</text>
+      <text x="392" y="291" font-size="9.5" fill="#475569">brick comes down</text>
+
+      <!-- Front Entry -->
+      <line x1="232" y1="415" x2="262" y2="415" stroke="#0f172a" stroke-width="4.5"/>
+      <text x="247" y="400" text-anchor="middle" font-size="9.5" font-weight="700" fill="#64748b">ENTRY</text>
+
+      <text x="200" y="438" text-anchor="middle" font-size="10" fill="#475569">Oak hardwood laced continuously across Living + Kitchen</text>
+    </g>
+  </svg>
+
+  <div class="legend">
+    <div class="legend-item"><span class="swatch" style="background:#dcfce7;border:1.5px solid #15803d"></span> Permanent west core (survives Yr 10)</div>
+    <div class="legend-item"><span class="swatch" style="background:#ffffff;border-top:3px dashed #2563eb;height:3px"></span> Flush structural beam</div>
+    <div class="legend-item"><span class="swatch" style="background:#fef3c7;border:1.5px dashed #d97706"></span> Phase-1 modular (removed Yr 10)</div>
+    <div class="legend-item"><span class="swatch" style="background:#f3e8ff;border:1.5px dashed #7c3aed"></span> Future Yr-10 central island</div>
+  </div>
+</section>
+
+<!-- ==================== SHEET 2: YEAR 10 OPTIONS ==================== -->
+<section class="sheet" data-group="year10">
+  <div class="sheet-head">
+    <h2>Sheet 2 — Year-10 Expanded Main Floor Options (~1,300–1,400 sq ft Main Floor)</h2>
+    <div class="sub">Scaled 7.5 px = 1 ft · Full lot width shown · Dashed outline = existing footprint</div>
+  </div>
+
+  <svg viewBox="0 0 960 440" xmlns="http://www.w3.org/2000/svg">
+    <!-- ==================== OPTION 1 ==================== -->
+    <g>
+      <text x="160" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">OPTION 1 · Full-East + Rear</text>
+      <text x="160" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#15803d">Path B core SURVIVES · Parking risk</text>
+
+      <rect x="15" y="48" width="290" height="380" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <text x="160" y="65" text-anchor="middle" font-size="9.5" fill="#64748b">BACKYARD (~38' remaining)</text>
+
+      <!-- Expanded house -->
+      <rect x="37" y="82" width="246" height="324" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+      <!-- Original footprint ghost -->
+      <path d="M 37 226 L 142 226 L 142 144 L 228 144 L 228 406 L 37 406 Z" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 3"/>
+
+      <line x1="65" y1="82" x2="255" y2="82" stroke="#2563eb" stroke-width="4.5"/>
+
+      <text x="98" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">FAMILY ROOM</text>
+      <text x="98" y="150" text-anchor="middle" font-size="9.5" fill="#64748b">~16' × 16'</text>
+      <ellipse cx="222" cy="140" rx="30" ry="18" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+      <text x="222" y="143" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">DINING</text>
+
+      <rect x="37" y="204" width="79" height="108" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="76" y="255" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">OFFICE</text>
+      <text x="76" y="269" text-anchor="middle" font-size="9" fill="#64748b">(Old Bed 3)</text>
+
+      <rect x="116" y="226" width="45" height="86" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="138" y="272" text-anchor="middle" font-size="9" font-weight="700" fill="#64748b">STAIRS</text>
+
+      <!-- Middle-East Kitchen -->
+      <rect x="162" y="226" width="20" height="84" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <text x="172" y="270" text-anchor="middle" font-size="8" font-weight="700" fill="#14532d" transform="rotate(-90 172 270)">PATH B CORE</text>
+      <rect x="206" y="222" width="28" height="84" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <text x="220" y="265" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0369a1" transform="rotate(-90 220 265)">10' ISLAND</text>
+      <rect x="266" y="218" width="16" height="92" fill="#f0f9ff" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="222" y="213" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">KITCHEN (~15' wide)</text>
+
+      <!-- Front -->
+      <rect x="37" y="312" width="124" height="94" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="99" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">LIVING RM</text>
+      <text x="99" y="370" text-anchor="middle" font-size="9" fill="#64748b">Original brick front</text>
+
+      <line x1="161" y1="332" x2="283" y2="332" stroke="#0f172a" stroke-width="1.5"/>
+      <line x1="224" y1="332" x2="224" y2="406" stroke="#0f172a" stroke-width="1.3"/>
+      <text x="192" y="372" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">FOYER</text>
+      <text x="254" y="366" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">MUD /</text>
+      <text x="254" y="379" text-anchor="middle" font-size="9" font-weight="700" fill="#0f172a">PWD</text>
+
+      <text x="160" y="422" text-anchor="middle" font-size="9.5" font-weight="600" fill="#d97706">Needs front-pad permit / CoA variance</text>
+    </g>
+
+    <!-- ==================== OPTION 2 ==================== -->
+    <g>
+      <text x="480" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">OPTION 2 · Integral Garage + Rear</text>
+      <text x="480" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#dc2626">Path B WIPED OUT · Cleanest zoning</text>
+
+      <rect x="335" y="48" width="290" height="380" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <text x="480" y="65" text-anchor="middle" font-size="9.5" fill="#64748b">BACKYARD (~38' remaining)</text>
+
+      <rect x="357" y="82" width="246" height="324" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+      <path d="M 357 226 L 462 226 L 462 144 L 548 144 L 548 406 L 357 406 Z" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 3"/>
+
+      <line x1="380" y1="82" x2="575" y2="82" stroke="#2563eb" stroke-width="4.5"/>
+
+      <text x="415" y="140" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">FAMILY ROOM</text>
+      <text x="415" y="154" text-anchor="middle" font-size="9.5" fill="#64748b">Fireplace + walkout</text>
+
+      <!-- Rear Kitchen -->
+      <path d="M 520 83 L 602 83 L 602 202 L 584 202 L 584 101 L 520 101 Z" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+      <rect x="508" y="130" width="54" height="28" fill="#fed7aa" stroke="#ea580c" stroke-width="1.6"/>
+      <text x="535" y="147" text-anchor="middle" font-size="8.5" font-weight="700" fill="#9a3412">9' ISLAND</text>
+      <text x="542" y="180" text-anchor="middle" font-size="10" font-weight="700" fill="#c2410c">NEW REAR</text>
+      <text x="542" y="193" text-anchor="middle" font-size="10" font-weight="700" fill="#c2410c">KITCHEN</text>
+
+      <!-- Middle -->
+      <rect x="357" y="226" width="79" height="86" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="396" y="266" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">DINING /</text>
+      <text x="396" y="279" text-anchor="middle" font-size="10" font-weight="700" fill="#0f172a">OFFICE</text>
+
+      <rect x="436" y="226" width="45" height="86" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="458" y="272" text-anchor="middle" font-size="9" font-weight="700" fill="#64748b">STAIRS</text>
+
+      <rect x="513" y="206" width="90" height="52" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="558" y="230" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">MUDROOM</text>
+      <text x="558" y="243" text-anchor="middle" font-size="9" fill="#64748b">+ Powder Rm</text>
+
+      <!-- Front -->
+      <rect x="357" y="312" width="108" height="94" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="411" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">LIVING /</text>
+      <text x="411" y="370" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">DINING</text>
+
+      <rect x="465" y="312" width="48" height="94" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="489" y="364" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">FOYER</text>
+
+      <!-- Integral Garage -->
+      <rect x="513" y="258" width="90" height="148" fill="#fee2e2" stroke="#dc2626" stroke-width="2"/>
+      <text x="558" y="323" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">1-CAR</text>
+      <text x="558" y="337" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">GARAGE</text>
+      <text x="558" y="354" text-anchor="middle" font-size="8.5" fill="#991b1b">(10'6" × 20' int.)</text>
+      <text x="558" y="368" text-anchor="middle" font-size="8.5" fill="#991b1b">Replaces old kitchen</text>
+
+      <text x="480" y="422" text-anchor="middle" font-size="9.5" font-weight="600" fill="#15803d">Solves parking · Changes front facade</text>
+    </g>
+
+    <!-- ==================== OPTION 3 ==================== -->
+    <g>
+      <text x="800" y="20" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">OPTION 3 · Keep Front Brick + Side Car</text>
+      <text x="800" y="36" text-anchor="middle" font-size="11" font-weight="700" fill="#d97706">Path B SURVIVES · Keeps charming facade</text>
+
+      <rect x="655" y="48" width="290" height="380" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4 3"/>
+      <text x="800" y="65" text-anchor="middle" font-size="9.5" fill="#64748b">BACKYARD (~38' remaining)</text>
+
+      <!-- Stepped Expanded Footprint -->
+      <path d="M 677 82 L 923 82 L 923 294 L 868 294 L 868 406 L 677 406 Z" fill="#ffffff" stroke="#0f172a" stroke-width="2.4"/>
+      <path d="M 677 226 L 782 226 L 782 144 L 868 144 L 868 406 L 677 406 Z" fill="none" stroke="#94a3b8" stroke-width="1.4" stroke-dasharray="5 3"/>
+
+      <line x1="705" y1="82" x2="895" y2="82" stroke="#2563eb" stroke-width="4.5"/>
+
+      <text x="738" y="136" text-anchor="middle" font-size="11" font-weight="700" fill="#0f172a">FAMILY ROOM</text>
+      <text x="738" y="150" text-anchor="middle" font-size="9.5" fill="#64748b">~16' × 15'</text>
+      <ellipse cx="862" cy="140" rx="30" ry="18" fill="#f8fafc" stroke="#334155" stroke-width="1.3"/>
+      <text x="862" y="143" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">DINING</text>
+
+      <!-- Middle -->
+      <rect x="677" y="204" width="79" height="108" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="716" y="255" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">OFFICE</text>
+      <text x="716" y="269" text-anchor="middle" font-size="9" fill="#64748b">(Old Bed 3)</text>
+
+      <rect x="756" y="226" width="45" height="86" fill="#f8fafc" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="778" y="272" text-anchor="middle" font-size="9" font-weight="700" fill="#64748b">STAIRS</text>
+
+      <!-- Kitchen behind car -->
+      <rect x="802" y="208" width="20" height="84" fill="#dcfce7" stroke="#15803d" stroke-width="2"/>
+      <text x="812" y="250" text-anchor="middle" font-size="8" font-weight="700" fill="#14532d" transform="rotate(-90 812 250)">PATH B CORE</text>
+      <rect x="844" y="212" width="28" height="74" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.6"/>
+      <text x="858" y="249" text-anchor="middle" font-size="8.5" font-weight="700" fill="#0369a1" transform="rotate(-90 858 249)">9' ISLAND</text>
+
+      <!-- Side Mudroom Door to Car -->
+      <line x1="886" y1="294" x2="914" y2="294" stroke="#2563eb" stroke-width="4"/>
+      <text x="900" y="284" text-anchor="middle" font-size="8.5" font-weight="700" fill="#2563eb">Mud door</text>
+
+      <!-- Front Original Brick Box -->
+      <rect x="677" y="312" width="124" height="94" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="739" y="356" text-anchor="middle" font-size="10.5" font-weight="700" fill="#0f172a">LIVING RM</text>
+      <text x="739" y="370" text-anchor="middle" font-size="9" font-weight="600" fill="#15803d">100% original front</text>
+
+      <rect x="801" y="312" width="67" height="94" fill="none" stroke="#0f172a" stroke-width="1.5"/>
+      <text x="834" y="351" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">FOYER /</text>
+      <text x="834" y="364" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">BAR /</text>
+      <text x="834" y="377" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">PWD</text>
+
+      <!-- Parked Car on Retained Front Driveway -->
+      <rect x="875" y="302" width="52" height="106" rx="10" fill="#e2e8f0" stroke="#64748b" stroke-width="1.6"/>
+      <text x="901" y="350" text-anchor="middle" font-size="9.5" font-weight="700" fill="#0f172a">CAR</text>
+      <text x="901" y="363" text-anchor="middle" font-size="8" fill="#475569">Driveway</text>
+      <text x="901" y="374" text-anchor="middle" font-size="8" fill="#475569">stays (~18')</text>
+
+      <text x="800" y="422" text-anchor="middle" font-size="9.5" font-weight="600" fill="#0f172a">Verify 5.6m car length on survey</text>
+    </g>
+  </svg>
+
+  <div class="notes-grid">
+    <div class="note-card">
+      <strong>Option 1: Full-East + Rear <span class="badge b-green">Path B Survives</span></strong>
+      Widens the kitchen to ~15' right through the old east brick wall, keeping Path B's west anchor wall intact. Catch: losing the driveway requires a front-pad permit or Committee of Adjustment parking variance.
+    </div>
+    <div class="note-card">
+      <strong>Option 2: Integral Garage + Rear <span class="badge b-red">Path B Wiped Out</span></strong>
+      Classic full-rebuild layout: integral garage + mudroom up front, new kitchen + family room overlooking the yard. Choose <b>Path A now</b> if this is even 30%+ likely.
+    </div>
+    <div class="note-card">
+      <strong>Option 3: Front Brick + Side Car <span class="badge b-amber">Best Charm Fit</span></strong>
+      Keeps the original 1940s front brick facade 100% untouched, parks beside the front half, and bumps east behind the car with a mudroom door straight to the driveway. Path B's west core can survive.
+    </div>
+  </div>
+</section>
+
+
+<script>
+  function showTab(group, btn) {
+    document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+    btn.classList.add('active');
+    document.querySelectorAll('section.sheet').forEach(s => {
+      if (group === 'all' || s.dataset.group === group) s.classList.remove('hidden');
+      else s.classList.add('hidden');
+    });
+  }
+</script>
+</body>
+</html>
